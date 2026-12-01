@@ -51,8 +51,8 @@ Most manuscript text is drafted by AI under my direction and revised by me. The 
 - **Checking chapters against the formal spine.** Each chapter's load-bearing sentences are turned into records and compared with what the Lean check actually establishes, so that the prose does not claim more than the logic supports.
   - Chapter 1 now ends with a stopping rule for how big "the system" under study should be: enlarge it only as far as that changes the failure you predict.
   - **Next:** bring Chapter 7, which picks up that question, in line with Chapter 1.
-- **Prediction questions.** The question texts, scoring rules, and a safety-case calculator are done ([predictions hub](https://towards-alignment.com/predictions/)). Frozen test protocols are moving to a separate claims registry ([ai-safety-claims](https://github.com/aintelope/ai-safety-claims)), so that someone other than me can host and resolve them.
-  - **Next:** listing on a forecasting platform, transfer to an independent host, and an archival copy.
+- **Prediction questions.** The question texts, scoring rules, and a safety-case calculator are done ([predictions hub](https://towards-alignment.com/predictions/)). Frozen test protocols live on a separate claims registry ([ai-safety-claims](https://github.com/aintelope/ai-safety-claims)) for independent hosting and resolution. All **18** catalog markets carry dated third-party [FutureSearch](https://futuresearch.ai/) snapshots on the hub until public listing; see LOG 2026-12-01.
+  - **Next:** Metaculus (or similar) listing, transfer to an independent host, and an archival copy (Zenodo).
 - **Version 2.0 planning** `[assumed]`. Version 2.0 is the planned next version of the book: it moves from "how do we tell a system is still aligned" toward "how do we build one". It also asks whether people will actually build the kind of system that would pass the checks, rather than describe their system in alignment language. I call that **constructibility**. This is plan-stage only and not in the current book ([plan](https://github.com/GunnarZarncke/towards-asi-alignment/blob/main/drafts/plans/construct/construct.md)).
 - **Ongoing:** field map upkeep, short "field news" cards on the site relating new papers and posts to the book, and the companion site itself.
 
@@ -79,7 +79,7 @@ Other open proposals cover detecting agents inside complex systems without assum
 ## Ideas
 
 - **Target composition for 2.0** `[assumed]`. Tentative: keep "can people still correct it" as the running reference, but stop forcing every target into that shape. Separate three things: where we want to end up, what constraints the path must respect, and an independently specified way to recover if the path goes wrong. A system that keeps itself viable can still be heading the wrong way. Viability does not settle direction.
-- **Interest matching between researchers**, using feeds like this one. Details open.
+- **Interest matching between researchers**, using feeds like this one. First cross-subscription: the host repo imports the [AI Safety Observatory](https://aisafetyobservatory.com/) bubble pulse ([knowledge-observatory](https://github.com/AntoniaFi/knowledge-observatory)) for private orientation; the companion site links to their public literature layer without republishing it.
 - **Proxy forecasting questions.** I submitted four questions to the ACX 2027 prediction contest. They track nearby, easier-to-resolve signals:
   - how many of five frontier labs will publicly blame a delay or access limit on a behavior-related condition in their own safety framework;
   - whether METR or the UK AI Security Institute withdraws an evaluation because the model broke the evaluation rules;
@@ -126,6 +126,7 @@ Recorded rather than buried. A selection:
   - citations from a two-month scan of LessWrong posts added to several chapters;
   - field-news cards on recursive self-improvement and on Paul Christiano's "building the plane as you fly it";
   - the agreement-bounds citation;
-  - this feed.
+  - this feed;
+  - bubble import of the Observatory knowledge feed and outbound pointers on the site plus Appendix B (30 Nov).
 - **Process:** project session logs no longer record personal data about identifiable people.
 - **Where to follow:** the [site updates page](https://towards-alignment.com/updates/), [field news](https://towards-alignment.com/news/), and this feed.
